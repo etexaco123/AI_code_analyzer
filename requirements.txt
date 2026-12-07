@@ -4,8 +4,8 @@ python-dotenv
 PyYAML
 graphviz
 slither-analyzer==0.9.6
-solc-select==1.0.4
 solidity-parser
 openai==0.28.1
+
 
 
