@@ -6,6 +6,7 @@ graphviz
 slither-analyzer==0.9.6
 solidity-parser
 openai==0.28.1
+setuptools==81.0.0
 
 
 
